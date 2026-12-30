@@ -1,86 +1,673 @@
-<!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vivian da Cunha - UX/UI Designer Júnior</title>
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-  <header>
-    <nav class="nav">
-      <h1 class="logo"><img src="./img/logo.svg" alt="Logo Vivian da Cunha" /></h1>
-      <button id="toggleTheme" class="theme-toggle">☀️ Modo Claro</button>
-    </nav>
-    <section class="hero">
-      <div class="hero-text">
-        <h2>Olá! Sou Vivian da Cunha<br><span>UX/UI Designer Júnior</span></h2>
-        <p>UX/UI Designer Júnior em transição de carreira, apaixonada por tecnologia e dedicada a criar experiências digitais intuitivas e acessíveis.</p>
-        <div class="social-links">
-          <a href="https://www.linkedin.com/in/viviancunha75" aria-label="LinkedIn"><img src="./img/linkedin.svg" alt="Página Linkedin Vivian da Cunha" /></a>
-          <a href="https://www.behance.net/viviandacunha2" aria-label="Behance"><img src="./img/behance.svg" alt="Página Behance Vivian da Cunha" /></a>
-          <a href="mailto:vi_cunha@hotmail.com" aria-label="E-mail"><img src="./img/email.svg" alt="E-mail Vivian da Cunha" /></a>
-        </div>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>Vivian da Cunha | UX/UI Designer – Portfólio</title>
+    <meta
+      name="description"
+      content="Portfólio de Vivian da Cunha, UX/UI Designer. Estudos de caso em interfaces, design system e identidade visual, com atenção à acessibilidade."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Vivian da Cunha | UX/UI Designer" />
+    <meta
+      property="og:description"
+      content="Portfólio de Vivian da Cunha, UX/UI Designer. Estudos de caso em interfaces, design system e identidade visual, com atenção à acessibilidade."
+    />
+    <meta property="og:image:alt" content="Vivian da Cunha, UX/UI Designer" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="assets/fonts/sora-latin-700-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script src="assets/js/tema.js"></script>
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+    <header class="topo">
+      <div class="container topo__linha">
+        <a class="marca" href="#inicio"
+          ><span class="marca__selo" aria-hidden="true">VC</span
+          ><span>Vivian da Cunha</span></a
+        >
+        <button
+          class="menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu"
+          hidden
+        >
+          Menu
+        </button>
+        <nav id="menu" class="menu" aria-label="Principal">
+          <ul>
+            <li><a href="#sobre">Sobre mim</a></li>
+            <li><a href="#estudos">Estudos de caso</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+        <button
+          class="tema-btn"
+          type="button"
+          aria-label="Ativar modo escuro"
+          hidden
+        >
+          <svg class="i-lua" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M20 14.5A8 8 0 0 1 9.500 4a8 8 0 1 0 10.500 10.500Z" />
+          </svg>
+          <svg class="i-sol" aria-hidden="true" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"
+            />
+          </svg>
+        </button>
       </div>
-      <img src="./img/foto-vivian.jpeg" alt="Foto de Vivian da Cunha sorrindo" class="hero-img" />
-    </section>
-  </header>
+    </header>
 
-  <main>
-    <section class="sobre">
-      <h2>Um pouco mais sobre mim</h2>
-      <div class="sobre-grid">
-        <div class="caixa-texto">
-          <img src="./img/transicao.png" alt="Ícone sobre mim 1" class="sobre-icone" />
-          <p>No início da minha transição de carreira, desenvolvo estudos de caso que aplicam princípios de design centrado no usuário para resolver problemas com soluções criativas e eficientes.</p>
+    <main id="conteudo" tabindex="-1">
+      <section id="inicio" class="hero container">
+        <div>
+          <p class="etiqueta">UX/UI Designer</p>
+          <h1>Vivian da Cunha</h1>
+          <p class="hero__lead">
+            Design de interfaces claras e acessíveis, apoiado por uma formação
+            em tecnologia.
+          </p>
+          <p>
+            Estou em transição de carreira para UX/UI. Parto das necessidades de
+            quem usa e combino esse olhar com a experiência em testes de
+            interfaces, documentação e desenvolvimento.
+          </p>
+          <div class="acoes">
+            <a class="btn btn--primario" href="#estudos">Ver estudos de caso</a>
+            <a class="btn btn--contorno" href="#contato">Entrar em contato</a>
+          </div>
         </div>
-        <div class="caixa-texto">
-          <img src="./img/aprendizado.png" alt="Ícone sobre mim 2" class="sobre-icone" />
-          <p>Sou movida pelo aprendizado contínuo e pela evolução profissional, e me dedico a criar produtos que atendam as expectativas dos usuários.</p>
+        <img
+          class="hero__foto"
+          src="assets/img/foto-vivian.webp"
+          width="800"
+          height="800"
+          alt="Vivian da Cunha sorrindo, de óculos."
+        />
+      </section>
+
+      <section id="sobre" class="secao container">
+        <h2>Sobre mim</h2>
+        <div class="colunas">
+          <div>
+            <p>
+              Sou formada em Ciência da Computação e em Sistemas para Internet.
+              Na IBM, trabalhei com testes de interfaces e funcionalidades em
+              projetos Salesforce, apoiei a documentação técnica em projetos
+              MuleSoft e colaborei com equipes multidisciplinares.
+            </p>
+            <p>
+              Hoje direciono essa base para UX/UI: crio estudos de caso com
+              design centrado no usuário, prototipo no Figma e dou atenção
+              especial à acessibilidade e à usabilidade.
+            </p>
+            <p>
+              Gosto de desafios, sigo aprendendo continuamente e quero
+              contribuir com experiência e comprometimento.
+            </p>
+          </div>
+          <div>
+            <h3>Formação</h3>
+            <ul class="linha">
+              <li>
+                <strong>Tecnologia em Sistemas para Internet</strong> FATEC
+                Rubens Lara, 2023
+              </li>
+              <li><strong>MBA em Gestão Hospitalar</strong> UNINTER, 2011</li>
+              <li>
+                <strong>Bacharelado em Ciência da Computação</strong>
+                Universidade Católica de Santos, 1998
+              </li>
+            </ul>
+          </div>
         </div>
-        <div class="caixa-texto">
-          <img src="./img/desafio.png" alt="Ícone sobre mim 3" class="sobre-icone" />
-          <p>Apaixonada por desafios, estou entusiasmada para contribuir com minha experiência e comprometimento como UX/UI Designer.</p>
+        <h3>Trajetória profissional</h3>
+        <ul class="linha">
+          <li>
+            <strong>Desenvolvedora de Aplicações Júnior</strong> IBM, 08/2023 –
+            03/2024
+          </li>
+          <li>
+            <strong>Early Associate Intern – Salesforce</strong> IBM, 09/2022 –
+            06/2023
+          </li>
+          <li><strong>Monitora voluntária</strong> FATEC Rubens Lara, 2021</li>
+          <li>
+            <strong>Técnica de Informática</strong> Universidade Paulista
+            (UNIP), 2012 – 2017
+          </li>
+          <li>
+            <strong>Estágio em programação</strong> I2S Informática Sistemas e
+            Serviços (Portugal), 2002
+          </li>
+          <li>
+            <strong>Auxiliar de biblioteca</strong> Universidade Católica de
+            Santos, 2001
+          </li>
+        </ul>
+        <details>
+          <summary>Certificações e destaques</summary>
+          <ul>
+            <li>Google UX Design Professional Certificate</li>
+            <li>Bootcamp UX Designer – Santander 2026</li>
+            <li>
+              Imersão Digital: User Experience e User Design (Alura Business)
+            </li>
+            <li>Enterprise Design Thinking Practitioner (IBM)</li>
+            <li>IBM Garage Foundation</li>
+            <li>Accessibility Foundations</li>
+            <li>Liderando Iniciativas de Acessibilidade Digital</li>
+            <li>Design System</li>
+            <li>Figma</li>
+            <li>Design Gráfico (FIAP)</li>
+            <li>IA com NotebookLM (DIO)</li>
+          </ul>
+        </details>
+      </section>
+
+      <section id="estudos" class="secao secao--destaque">
+        <div class="container">
+          <h2>Estudos de caso</h2>
+          <p class="intro">
+            Sete projetos. Os três primeiros mostram de forma mais direta meu
+            trabalho com UX/UI.
+          </p>
+          <ul class="grade">
+            <li class="card card--destaque card--principal">
+              <article aria-labelledby="t-app">
+                <img
+                  src="assets/img/app.webp"
+                  width="567"
+                  height="340"
+                  alt="Capa do projeto: dois celulares com telas de entrada do Resgate Pet sobre fundo vermelho."
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="card__corpo">
+                  <p class="etiqueta">UX/UI Design</p>
+                  <h3 id="t-app">Aplicativo Resgate Pet</h3>
+                  <dl>
+                    <div>
+                      <dt>Problema</dt>
+                      <dd>
+                        Facilitar o resgate de animais em situação de rua por
+                        pessoas comuns dispostas a ajudar.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Solução</dt>
+                      <dd>
+                        Aplicativo para ONGs e governo, com acionamento de
+                        resgates, eventos, parceiros e informações sobre as ONGs
+                        participantes.
+                      </dd>
+                    </div>
+                  </dl>
+                  <div class="card__acoes">
+                    <a
+                      class="btn btn--primario"
+                      href="https://www.behance.net/gallery/210818549/Aplicativo-Resgate-Pet"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Ver projeto completo<span class="sr-only"
+                        >: Aplicativo Resgate Pet (abre em nova aba)</span
+                      >
+                      <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                </div>
+              </article>
+            </li>
+            <li class="card card--destaque">
+              <article aria-labelledby="t-healthdoc">
+                <img
+                  src="assets/img/healthdoc.webp"
+                  width="567"
+                  height="340"
+                  alt="Capa do estudo de caso HealthDoc: logotipo ao lado de uma profissional de saúde usando máscara."
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="card__corpo">
+                  <p class="etiqueta">UX/UI Design</p>
+                  <h3 id="t-healthdoc">HealthDoc – Registros de Pacientes</h3>
+                  <dl>
+                    <div>
+                      <dt>Contexto</dt>
+                      <dd>
+                        Estudo de caso do curso de UX Design (NV · CIEE +
+                        Google).
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Solução</dt>
+                      <dd>
+                        Aplicativo desenvolvido para facilitar o acesso a
+                        informações de saúde e bem-estar.
+                      </dd>
+                    </div>
+                  </dl>
+                  <div class="card__acoes">
+                    <a
+                      class="btn btn--primario"
+                      href="https://www.behance.net/gallery/218490207/HealthDoc-Resistros-de-Pacientes"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Ver projeto completo<span class="sr-only"
+                        >: HealthDoc – Registros de Pacientes (abre em nova
+                        aba)</span
+                      >
+                      <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                </div>
+              </article>
+            </li>
+            <li class="card card--destaque">
+              <article aria-labelledby="t-vdc">
+                <img
+                  src="assets/img/vdc.webp"
+                  width="567"
+                  height="340"
+                  alt="Capa do Design System VdC Styles, com a ilustração de um gato sobre fundo amarelo."
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="card__corpo">
+                  <p class="etiqueta">Design System</p>
+                  <h3 id="t-vdc">VdC Styles – Design System</h3>
+                  <dl>
+                    <div>
+                      <dt>Objetivo</dt>
+                      <dd>
+                        Garantir consistência e eficiência no design do Resgate
+                        Pet.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Solução</dt>
+                      <dd>
+                        Padrões e componentes que facilitam a criação e a
+                        manutenção das interfaces.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Ferramentas</dt>
+                      <dd>Zeroheight (documentação)</dd>
+                    </div>
+                  </dl>
+                  <div class="card__acoes">
+                    <a
+                      class="btn btn--primario"
+                      href="https://zeroheight.com/6006e0525/p/516941-vdc-styles"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Ver projeto completo<span class="sr-only"
+                        >: VdC Styles – Design System (abre em nova aba)</span
+                      >
+                      <span aria-hidden="true">↗</span></a
+                    ><a
+                      class="link"
+                      href="https://www.behance.net/gallery/210207475/VdC-Styles-Design-System"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Ver no Behance<span class="sr-only"
+                        >: VdC Styles – Design System (abre em nova aba)</span
+                      >
+                      <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                </div>
+              </article>
+            </li>
+            <li class="card">
+              <article aria-labelledby="t-miv">
+                <img
+                  src="assets/img/miv.webp"
+                  width="567"
+                  height="340"
+                  alt="Capa do Manual de Identidade Visual Resgate Pet, com parte do símbolo da marca."
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="card__corpo">
+                  <p class="etiqueta">Branding e Identidade Visual</p>
+                  <h3 id="t-miv">Manual de Identidade Visual Resgate Pet</h3>
+                  <dl>
+                    <div>
+                      <dt>Objetivo</dt>
+                      <dd>
+                        Manter a marca forte e reconhecível em todas as
+                        plataformas e junto ao público.
+                      </dd>
+                    </div>
+                  </dl>
+                  <div class="card__acoes">
+                    <a
+                      class="btn btn--contorno"
+                      href="https://www.behance.net/gallery/210197349/Manual-de-Identidade-Visual-Resgate-Pet"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Ver projeto completo<span class="sr-only"
+                        >: Manual de Identidade Visual Resgate Pet (abre em nova
+                        aba)</span
+                      >
+                      <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                </div>
+              </article>
+            </li>
+            <li class="card">
+              <article aria-labelledby="t-pitch">
+                <img
+                  src="assets/img/pitch.webp"
+                  width="567"
+                  height="340"
+                  alt="Capa do pitch: logotipo Resgate Pet e o lema “Amor que transforma”."
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="card__corpo">
+                  <p class="etiqueta">Apresentação e Comunicação Visual</p>
+                  <h3 id="t-pitch">Pitch Resgate Pet</h3>
+                  <dl>
+                    <div>
+                      <dt>Sobre</dt>
+                      <dd>Apresentação do projeto Resgate Pet.</dd>
+                    </div>
+                  </dl>
+                  <div class="card__acoes">
+                    <a
+                      class="btn btn--contorno"
+                      href="https://www.behance.net/gallery/212243467/Pitch-Resgate-Pet"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Ver projeto completo<span class="sr-only"
+                        >: Pitch Resgate Pet (abre em nova aba)</span
+                      >
+                      <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                </div>
+              </article>
+            </li>
+            <li class="card">
+              <article aria-labelledby="t-sorveteria">
+                <img
+                  src="assets/img/sorveteria.webp"
+                  width="567"
+                  height="340"
+                  alt="Logotipo da sorveteria Sabor de Verão sobre faixas coral, amarela e turquesa."
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="card__corpo">
+                  <p class="etiqueta">Projeto conceitual de design</p>
+                  <h3 id="t-sorveteria">Sorveteria Sabor de Verão</h3>
+                  <dl>
+                    <div>
+                      <dt>Sobre</dt>
+                      <dd>
+                        Estudo de caso de mídia social para uma sorveteria
+                        fictícia.
+                      </dd>
+                    </div>
+                  </dl>
+                  <div class="card__acoes">
+                    <a
+                      class="btn btn--contorno"
+                      href="https://www.behance.net/gallery/221181323/Sorveteria-Sabor-de-Verao-%28ficticio%29"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Ver projeto completo<span class="sr-only"
+                        >: Sorveteria Sabor de Verão (abre em nova aba)</span
+                      >
+                      <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                </div>
+              </article>
+            </li>
+            <li class="card">
+              <article aria-labelledby="t-ebook">
+                <img
+                  src="assets/img/ebook.webp"
+                  width="1134"
+                  height="493"
+                  alt="Ilustração do e-book: personagem em forma de caixa de leite com o texto “Zero lactose”."
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="card__corpo">
+                  <p class="etiqueta">
+                    Design Editorial e Inteligência Artificial
+                  </p>
+                  <h3 id="t-ebook">
+                    Criação de E-book com ChatGPT e Midjourney
+                  </h3>
+                  <dl>
+                    <div>
+                      <dt>Sobre</dt>
+                      <dd>
+                        Estudo de caso sobre a criação de um e-book com apoio de
+                        inteligência artificial.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Ferramentas</dt>
+                      <dd>ChatGPT, Midjourney</dd>
+                    </div>
+                  </dl>
+                  <div class="card__acoes">
+                    <a
+                      class="btn btn--contorno"
+                      href="https://www.behance.net/gallery/228884855/-Criando-um-Ebook-com-ChatGPT-MidJourney"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Ver projeto completo<span class="sr-only"
+                        >: Criação de E-book com ChatGPT e Midjourney (abre em
+                        nova aba)</span
+                      >
+                      <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                </div>
+              </article>
+            </li>
+          </ul>
         </div>
+      </section>
+
+      <section id="habilidades" class="secao container">
+        <h2>Habilidades e ferramentas</h2>
+        <div class="blocos">
+          <div class="bloco">
+            <h3>UX Design</h3>
+            <ul class="chips">
+              <li>Design Thinking</li>
+              <li>Personas</li>
+              <li>Jornada do usuário</li>
+              <li>Arquitetura da informação</li>
+              <li>Usabilidade</li>
+            </ul>
+          </div>
+          <div class="bloco">
+            <h3>UI Design</h3>
+            <ul class="chips">
+              <li>Interface Design</li>
+              <li>Design Systems</li>
+              <li>Prototipação</li>
+              <li>Wireframes</li>
+              <li>Responsividade</li>
+            </ul>
+          </div>
+          <div class="bloco">
+            <h3>Acessibilidade</h3>
+            <ul class="chips">
+              <li>WCAG</li>
+              <li>Contraste</li>
+              <li>Navegação por teclado</li>
+              <li>Design inclusivo</li>
+            </ul>
+          </div>
+          <div class="bloco">
+            <h3>Ferramentas e tecnologias</h3>
+            <ul class="chips">
+              <li>Figma</li>
+              <li>Canva</li>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+          <div class="bloco">
+            <h3>Processos</h3>
+            <ul class="chips">
+              <li>Metodologias ágeis</li>
+              <li>Documentação técnica</li>
+              <li>Testes de interfaces</li>
+              <li>IA aplicada à produtividade</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="secao container">
+        <div class="contato">
+          <h2>Vamos conversar?</h2>
+          <p>
+            Estou aberta a oportunidades em UX/UI Design, projetos e networking.
+          </p>
+          <p class="contato__email">
+            <a href="mailto:vi_cunha@hotmail.com">vi_cunha@hotmail.com</a>
+          </p>
+          <div class="acoes">
+            <a class="btn btn--primario" href="mailto:vi_cunha@hotmail.com"
+              >Enviar e-mail</a
+            >
+            <button class="btn btn--contorno" type="button" id="copiar" hidden>
+              Copiar e-mail
+            </button>
+          </div>
+          <p id="status" role="status"></p>
+          <ul class="redes">
+            <li>
+              <a
+                class="link"
+                href="https://www.linkedin.com/in/viviancunha75"
+                target="_blank"
+                rel="noopener noreferrer"
+                >LinkedIn<span class="sr-only"
+                  >: perfil de Vivian da Cunha (abre em nova aba)</span
+                >
+                <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <a
+                class="link"
+                href="https://www.behance.net/viviandacunha2"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Behance<span class="sr-only"
+                  >: perfil de Vivian da Cunha (abre em nova aba)</span
+                >
+                <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <a
+                class="link"
+                href="https://www.credly.com/users/vivian-da-cunha/badges"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Credly<span class="sr-only"
+                  >: perfil de Vivian da Cunha (abre em nova aba)</span
+                >
+                <span aria-hidden="true">↗</span></a
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <div class="container">
+        <p><strong>Vivian da Cunha</strong> · UX/UI Designer</p>
+        <nav aria-label="Rodapé">
+          <ul class="redes">
+            <li><a href="#sobre">Sobre mim</a></li>
+            <li><a href="#estudos">Estudos de caso</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+        <ul class="redes">
+          <li>
+            <a
+              class="link"
+              href="https://www.linkedin.com/in/viviancunha75"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn<span class="sr-only"
+                >: perfil de Vivian da Cunha (abre em nova aba)</span
+              >
+              <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li>
+            <a
+              class="link"
+              href="https://www.behance.net/viviandacunha2"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Behance<span class="sr-only"
+                >: perfil de Vivian da Cunha (abre em nova aba)</span
+              >
+              <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li>
+            <a
+              class="link"
+              href="https://www.credly.com/users/vivian-da-cunha/badges"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Credly<span class="sr-only"
+                >: perfil de Vivian da Cunha (abre em nova aba)</span
+              >
+              <span aria-hidden="true">↗</span></a
+            >
+          </li>
+        </ul>
+        <p>
+          © <span id="ano">2026</span> Vivian da Cunha. Todos os direitos
+          reservados.
+        </p>
       </div>
-    </section>
-
-    <section class="habilidades">
-      <h2>Meu conjunto de habilidades</h2>
-      <ul class="habilidades-list">
-        <li><img src="./img/arquitetura-da-informacao.png" alt="Arquitetura da Informação" /><p>Arquitetura da Informação</p></li>
-        <li><img src="./img/prototipagem.png" alt="Prototipagem" /><p>Prototipagem</p></li>
-        <li><img src="./img/design-de-interação.png" alt="Design de Interfaces e Design System" /><p>Design de Interfaces e Design System</p></li>
-        <li><img src="./img/design-de-interface-do-usuario.png" alt="Pesquisa com usuários" /><p>Pesquisa com usuários</p></li>
-      </ul>
-    </section>
-
-    <section class="projetos">
-      <div class="projetos-header">
-        <h2>Projetos em Destaque</h2>
-        <div class="carousel-controls">
-          <button class="carousel-btn prev" aria-label="Projeto anterior">&#8592;</button>
-          <button class="carousel-btn next" aria-label="Próximo projeto">&#8594;</button>
-        </div>
-      </div>
-      <div class="carousel" aria-label="Carrossel de projetos">
-        <div class="carousel-track" tabindex="0"></div>
-        <div class="carousel-indicators"></div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer>
-    <p>Vamos conversar?</p>
-    <div class="social-links">
-      <a href="https://www.linkedin.com/in/viviancunha75" aria-label="LinkedIn"><img src="./img/linkedin.svg" alt="Página Linkedin Vivian da Cunha" /></a>
-      <a href="https://www.behance.net/viviandacunha2" aria-label="Behance"><img src="./img/behance.svg" alt="Página Behance Vivian da Cunha" /></a>
-      <a href="mailto:vi_cunha@hotmail.com" aria-label="E-mail"><img src="./img/email.svg" alt="E-mail Vivian da Cunha" /></a>
-    </div>
-    <p class="copy">© 2025 Vivian da Cunha. Todos os direitos reservados.</p>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
+    </footer>
+  </body>
 </html>
